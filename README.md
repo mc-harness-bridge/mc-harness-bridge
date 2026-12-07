@@ -19,7 +19,16 @@ curl -fsSL https://github.com/mc-harness-bridge/cli/releases/download/v0.1.0/ins
 Windows PowerShell
 
 ```powershell
-& ([scriptblock]::Create((irm https://github.com/mc-harness-bridge/cli/releases/download/v0.1.0/install.ps1))) -Version v0.1.0 -Online
+$url = 'https://github.com/mc-harness-bridge/cli/releases/download/v0.1.0/install.ps1'
+$file = Join-Path $env:TEMP ('bridge-install-' + [guid]::NewGuid() + '.ps1')
+try {
+    Invoke-WebRequest -UseBasicParsing -Uri $url -OutFile $file -ErrorAction Stop
+    $source = Get-Content -LiteralPath $file -Raw -ErrorAction Stop
+    if ([string]::IsNullOrWhiteSpace($source)) { throw 'The installer download is empty.' }
+    & ([scriptblock]::Create($source)) -Version v0.1.0 -Online
+} finally {
+    if (Test-Path -LiteralPath $file) { Remove-Item -LiteralPath $file }
+}
 ```
 
 Both installers verify the binary against the release's SHA-256 manifest and print its installed path.
