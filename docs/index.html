@@ -3,29 +3,49 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Connect Minecraft 26.2 to an agent with a Fabric Mod, standalone CLI and a versioned skill.">
-<title>MC Harness Bridge</title>
+<meta name="description" content="A Minecraft research assistant for observing game state, running experiments on world copies, and reporting findings in game.">
+<title>MC Harness Bridge · Minecraft Research Assistant</title>
+<link rel="alternate" hreflang="en" href="./">
+<link rel="alternate" hreflang="zh-CN" href="zh.html">
 <link rel="stylesheet" href="site.css">
+<script src="theme.js"></script>
 <script src="site.js" defer></script>
 </head>
 <body>
 <header class="wrap bar">
   <a class="brand" href="./"><span class="mark" aria-hidden="true">▦</span> MC Harness Bridge</a>
-  <nav aria-label="Main navigation"><a href="#install">Install</a><a href="#verification">Verification</a><a href="https://github.com/mc-harness-bridge/mc-harness-bridge">GitHub ↗</a></nav>
+  <nav aria-label="Main navigation">
+    <a href="#research">Capabilities</a>
+    <a href="#install">Install</a>
+    <a href="#verification">Verification</a>
+    <a href="https://github.com/mc-harness-bridge/mc-harness-bridge">GitHub ↗</a>
+  </nav>
+  <div class="preferences">
+    <a href="zh.html" lang="zh-CN" hreflang="zh-CN">中文</a>
+    <button type="button" id="theme" hidden></button>
+  </div>
 </header>
 <main>
   <section class="hero wrap">
     <div>
       <a class="version" href="https://github.com/mc-harness-bridge/mc-harness-bridge/releases/tag/v0.1.0">v0.1.0 Preview</a>
-      <h1>Connect an agent<br>to <em>Minecraft.</em></h1>
-      <p>Let players ask questions with <code>@agent</code>. The Bridge captures game context and a world snapshot, so an agent can investigate on a separate copy and reply in game.</p>
+      <h1>A research assistant<br>for <em>Minecraft.</em></h1>
+      <p>Ask <code>@agent</code> how a machine works or why it behaves a certain way. The assistant starts from your in-game context, tests hypotheses on a world copy, and reports what it observed.</p>
       <div class="actions"><a class="primary" href="#install">Get started ↓</a><a href="https://github.com/mc-harness-bridge/mod/releases/download/v0.1.0/mc-harness-bridge-0.1.0.jar">Download Mod JAR ↗</a></div>
     </div>
     <ol class="flow" aria-label="Game chat workflow">
       <li><span class="node" aria-hidden="true">▦</span><div><strong>Minecraft source world</strong><span><code>@agent</code> captures context and a snapshot</span></div></li>
-      <li><span class="node" aria-hidden="true">⇄</span><div><strong>Bridge Mod + CLI</strong><span>Signed Webhook and verified snapshot download</span></div></li>
-      <li><span class="node" aria-hidden="true">⌘</span><div><strong>Hermes + analysis copy</strong><span>Investigate and send a reply to the player</span></div></li>
+      <li><span class="node" aria-hidden="true">⇄</span><div><strong>Bridge Mod + CLI</strong><span>Signed webhook and verified snapshot download</span></div></li>
+      <li><span class="node" aria-hidden="true">⌘</span><div><strong>Hermes + analysis copy</strong><span>Test hypotheses and reply to the player</span></div></li>
     </ol>
+  </section>
+  <section class="wrap research" id="research">
+    <h2>From question to experiment</h2>
+    <div class="research-grid">
+      <article><h3>Observe in context</h3><p>Start from the player’s position, view direction and target. Query loaded blocks and capture a full or region-scoped snapshot of the source world.</p></article>
+      <article><h3>Experiment on a copy</h3><p>Restore a separate analysis instance. Pause, advance by a set number of ticks or resume to see how the machine responds to an input. Experiments stay on the copy.</p></article>
+      <article><h3>Report from observations</h3><p>Record transient results such as a minecart’s inventory as it exits. Read back the observations, then send the findings to the player who asked.</p></article>
+    </div>
   </section>
   <section id="install" class="install">
     <div class="wrap">
@@ -45,7 +65,7 @@
         </article>
         <article>
           <h3>Agent skill</h3>
-          <p>Run the matching command on the host where your agent runs. For game chat through Hermes, set up the native Webhook route and Bridge credentials.</p>
+          <p>Run the matching command on the host where your agent runs. For game chat through Hermes, set up the native webhook route and Bridge credentials.</p>
           <div class="terminal"><div class="terminal-head">Hermes</div><pre><code>gh skill install mc-harness-bridge/mc-harness-bridge mc-harness-bridge@v0.1.0 --dir "${HERMES_HOME:-$HOME/.hermes}/skills"
 hermes skills list</code></pre></div>
           <div class="terminal"><div class="terminal-head">Codex</div><pre><code>gh skill install mc-harness-bridge/mc-harness-bridge mc-harness-bridge@v0.1.0 --agent codex --scope user</code></pre></div>

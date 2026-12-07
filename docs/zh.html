@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Minecraft 研究助理。观察游戏状态，在世界副本做实验，并在游戏中回报结果。">
+<title>MC Harness Bridge · Minecraft 研究助理</title>
+<link rel="alternate" hreflang="en" href="./">
+<link rel="alternate" hreflang="zh-CN" href="zh.html">
+<link rel="stylesheet" href="site.css">
+<script src="theme.js"></script>
+<script src="site.js" defer></script>
+</head>
+<body>
+<header class="wrap bar">
+  <a class="brand" href="zh.html"><span class="mark" aria-hidden="true">▦</span> MC Harness Bridge</a>
+  <nav aria-label="主导航">
+    <a href="#research">研究能力</a>
+    <a href="#install">安装</a>
+    <a href="#verification">实跑验证</a>
+    <a href="https://github.com/mc-harness-bridge/mc-harness-bridge">GitHub ↗</a>
+  </nav>
+  <div class="preferences">
+    <a href="./" lang="en" hreflang="en">English</a>
+    <button type="button" id="theme" hidden></button>
+  </div>
+</header>
+<main>
+  <section class="hero wrap">
+    <div>
+      <a class="version" href="https://github.com/mc-harness-bridge/mc-harness-bridge/releases/tag/v0.1.0">v0.1.0 预览版</a>
+      <h1>Minecraft<br><em>研究助理</em></h1>
+      <p>在游戏中用 <code>@agent</code> 询问机器如何运作，或排查它为什么出现异常。研究助理从你的位置和视角出发，在世界副本中验证假设，再把观察结果回报给你。</p>
+      <div class="actions"><a class="primary" href="#install">开始安装 ↓</a><a href="https://github.com/mc-harness-bridge/mod/releases/download/v0.1.0/mc-harness-bridge-0.1.0.jar">下载 Mod JAR ↗</a></div>
+    </div>
+    <ol class="flow" aria-label="游戏内研究流程">
+      <li><span class="node" aria-hidden="true">▦</span><div><strong>Minecraft 源世界</strong><span><code>@agent</code> 触发上下文采集和快照</span></div></li>
+      <li><span class="node" aria-hidden="true">⇄</span><div><strong>Bridge Mod + CLI</strong><span>签名 Webhook 与快照下载校验</span></div></li>
+      <li><span class="node" aria-hidden="true">⌘</span><div><strong>Hermes 与分析副本</strong><span>验证假设并回报给原玩家</span></div></li>
+    </ol>
+  </section>
+  <section class="wrap research" id="research">
+    <h2>从问题到实验</h2>
+    <div class="research-grid">
+      <article><h3>观察现场</h3><p>从玩家的位置、朝向和准星指向开始调查。查询已加载的方块，按需捕获全世界快照或指定区块范围的快照。</p></article>
+      <article><h3>在副本做实验</h3><p>恢复独立的分析实例。暂停、按指定 tick 数推进或继续运行，观察机器如何响应输入。实验操作留在副本。</p></article>
+      <article><h3>用观测结果回答</h3><p>记录矿车弹出后的库存等瞬态结果。读回观测记录，再把结论发给提问的玩家。</p></article>
+    </div>
+  </section>
+  <section id="install" class="install">
+    <div class="wrap">
+      <h2>安装</h2>
+      <div class="steps">
+        <article>
+          <h3>Fabric Mod</h3>
+          <p>使用 Minecraft 26.2、Java 25 和 Fabric API 0.161.0+26.2。将 Bridge JAR 和 Fabric API 放进实例的 <code>mods</code> 目录，再配置 TLS 和玩家访问权限。</p>
+          <div class="links"><a href="https://github.com/mc-harness-bridge/mod/releases/tag/v0.1.0">Mod 下载 ↗</a><a href="https://github.com/mc-harness-bridge/mod#configure">Mod 配置 ↗</a></div>
+        </article>
+        <article>
+          <h3>Bridge CLI</h3>
+          <p>安装脚本会校验下载文件。将安装目录加入 PATH，再配置源世界连接。</p>
+          <div class="terminal"><div class="terminal-head">Linux / macOS</div><pre><code>curl -fsSL https://github.com/mc-harness-bridge/cli/releases/download/v0.1.0/install.sh | sh -s -- v0.1.0 --online</code></pre></div>
+          <div class="terminal"><div class="terminal-head">Windows PowerShell</div><pre><code>&amp; ([scriptblock]::Create((irm https://github.com/mc-harness-bridge/cli/releases/download/v0.1.0/install.ps1))) -Version v0.1.0 -Online</code></pre></div>
+          <div class="links"><a href="https://github.com/mc-harness-bridge/cli/releases/tag/v0.1.0">CLI 二进制 ↗</a><a href="https://github.com/mc-harness-bridge/cli#profiles">连接配置 ↗</a></div>
+        </article>
+        <article>
+          <h3>安装技能（skill）</h3>
+          <p>在 Agent 实际运行的主机上执行对应命令。用 Hermes 处理游戏聊天时，还需要配置原生 Webhook 路由和 Bridge 凭据。</p>
+          <div class="terminal"><div class="terminal-head">Hermes</div><pre><code>gh skill install mc-harness-bridge/mc-harness-bridge mc-harness-bridge@v0.1.0 --dir "${HERMES_HOME:-$HOME/.hermes}/skills"
+hermes skills list</code></pre></div>
+          <div class="terminal"><div class="terminal-head">Codex</div><pre><code>gh skill install mc-harness-bridge/mc-harness-bridge mc-harness-bridge@v0.1.0 --agent codex --scope user</code></pre></div>
+          <div class="links"><a href="https://github.com/mc-harness-bridge/agent-hooks">Hermes 配置 ↗</a><a href="https://github.com/mc-harness-bridge/mc-harness-bridge/tree/v0.1.0/skills/mc-harness-bridge">技能源码 ↗</a></div>
+        </article>
+      </div>
+    </div>
+  </section>
+  <section class="wrap verification" id="verification">
+    <div><h2>Minecart ROM 实跑验证</h2><p>Hermes 恢复快照，在副本里操作音符盒，并在游戏内回复同一位在线玩家。独立记录器逐车逐槽核对了全部五辆矿车，覆盖空车和重复库存。</p><a href="https://github.com/mc-harness-bridge/mc-harness-bridge/tree/main/evidence">查看实跑证据 ↗</a></div>
+    <div><h3>平台验证</h3><p>公开下载安装和实际连接已在 Windows amd64、WSL Linux amd64 验证。Windows arm64、Linux arm64 和两种 macOS 架构已有交叉编译产物。</p><a href="https://github.com/mc-harness-bridge/design/blob/main/status-2026-12-07.md">查看恢复覆盖范围和限制 ↗</a></div>
+  </section>
+</main>
+<footer class="wrap"><span>MC Harness Bridge</span><a href="https://github.com/mc-harness-bridge/mc-harness-bridge/issues">GitHub 问题跟踪 ↗</a></footer>
+</body>
+</html>
