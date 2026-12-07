@@ -60,16 +60,7 @@
           <h3>Bridge CLI</h3>
           <p>安装脚本会校验下载文件。将安装目录加入 PATH，再配置源世界连接。</p>
           <div class="terminal"><div class="terminal-head">Linux / macOS</div><pre><code>curl -fsSL https://github.com/mc-harness-bridge/cli/releases/download/v0.1.0/install.sh | sh -s -- v0.1.0 --online</code></pre></div>
-          <div class="terminal"><div class="terminal-head">Windows PowerShell</div><pre><code>$url = 'https://github.com/mc-harness-bridge/cli/releases/download/v0.1.0/install.ps1'
-$file = Join-Path $env:TEMP ('bridge-install-' + [guid]::NewGuid() + '.ps1')
-try {
-    Invoke-WebRequest -UseBasicParsing -Uri $url -OutFile $file -ErrorAction Stop
-    $source = Get-Content -LiteralPath $file -Raw -ErrorAction Stop
-    if ([string]::IsNullOrWhiteSpace($source)) { throw 'The installer download is empty.' }
-    &amp; ([scriptblock]::Create($source)) -Version v0.1.0 -Online
-} finally {
-    if (Test-Path -LiteralPath $file) { Remove-Item -LiteralPath $file }
-}</code></pre></div>
+          <div class="terminal"><div class="terminal-head">Windows PowerShell</div><pre><code>&amp; ([scriptblock]::Create((irm https://github.com/mc-harness-bridge/cli/releases/download/v0.1.0/install.ps1 -ErrorAction Stop))) -Version v0.1.0 -Online</code></pre></div>
           <div class="links"><a href="https://github.com/mc-harness-bridge/cli/releases/tag/v0.1.0">CLI 二进制 ↗</a><a href="https://github.com/mc-harness-bridge/cli#profiles">连接配置 ↗</a></div>
         </article>
         <article>
