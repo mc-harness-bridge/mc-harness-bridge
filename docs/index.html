@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Connect Minecraft 26.2 to an agent with a Fabric Mod, standalone CLI and a versioned skill.">
+<title>MC Harness Bridge</title>
+<link rel="stylesheet" href="site.css">
+<script src="site.js" defer></script>
+</head>
+<body>
+<header class="wrap bar">
+  <a class="brand" href="./"><span class="mark" aria-hidden="true">▦</span> MC Harness Bridge</a>
+  <nav aria-label="Main navigation"><a href="#install">Install</a><a href="#verification">Verification</a><a href="https://github.com/mc-harness-bridge/mc-harness-bridge">GitHub ↗</a></nav>
+</header>
+<main>
+  <section class="hero wrap">
+    <div>
+      <a class="version" href="https://github.com/mc-harness-bridge/mc-harness-bridge/releases/tag/v0.1.0">v0.1.0 Preview</a>
+      <h1>Connect an agent<br>to <em>Minecraft.</em></h1>
+      <p>Let players ask questions with <code>@agent</code>. The Bridge captures game context and a world snapshot, so an agent can investigate on a separate copy and reply in game.</p>
+      <div class="actions"><a class="primary" href="#install">Get started ↓</a><a href="https://github.com/mc-harness-bridge/mod/releases/download/v0.1.0/mc-harness-bridge-0.1.0.jar">Download Mod JAR ↗</a></div>
+    </div>
+    <ol class="flow" aria-label="Game chat workflow">
+      <li><span class="node" aria-hidden="true">▦</span><div><strong>Minecraft source world</strong><span><code>@agent</code> captures context and a snapshot</span></div></li>
+      <li><span class="node" aria-hidden="true">⇄</span><div><strong>Bridge Mod + CLI</strong><span>Signed Webhook and verified snapshot download</span></div></li>
+      <li><span class="node" aria-hidden="true">⌘</span><div><strong>Hermes + analysis copy</strong><span>Investigate and send a reply to the player</span></div></li>
+    </ol>
+  </section>
+  <section id="install" class="install">
+    <div class="wrap">
+      <h2>Install</h2>
+      <div class="steps">
+        <article>
+          <h3>Fabric Mod</h3>
+          <p>Use Minecraft 26.2, Java 25 and Fabric API 0.161.0+26.2. Put the Bridge JAR and Fabric API in the instance’s <code>mods</code> directory, then configure TLS and player access.</p>
+          <div class="links"><a href="https://github.com/mc-harness-bridge/mod/releases/tag/v0.1.0">Mod release ↗</a><a href="https://github.com/mc-harness-bridge/mod#configure">Mod setup ↗</a></div>
+        </article>
+        <article>
+          <h3>Bridge CLI</h3>
+          <p>The installers verify the release checksum. Add the printed directory to your PATH, then configure a source profile.</p>
+          <div class="terminal"><div class="terminal-head">Linux / macOS</div><pre><code>curl -fsSL https://github.com/mc-harness-bridge/cli/releases/download/v0.1.0/install.sh | sh -s -- v0.1.0 --online</code></pre></div>
+          <div class="terminal"><div class="terminal-head">Windows PowerShell</div><pre><code>&amp; ([scriptblock]::Create((irm https://github.com/mc-harness-bridge/cli/releases/download/v0.1.0/install.ps1))) -Version v0.1.0 -Online</code></pre></div>
+          <div class="links"><a href="https://github.com/mc-harness-bridge/cli/releases/tag/v0.1.0">CLI binaries ↗</a><a href="https://github.com/mc-harness-bridge/cli#profiles">Profile setup ↗</a></div>
+        </article>
+        <article>
+          <h3>Agent skill</h3>
+          <p>Run the matching command on the host where your agent runs. For game chat through Hermes, set up the native Webhook route and Bridge credentials.</p>
+          <div class="terminal"><div class="terminal-head">Hermes</div><pre><code>gh skill install mc-harness-bridge/mc-harness-bridge mc-harness-bridge@v0.1.0 --dir "${HERMES_HOME:-$HOME/.hermes}/skills"
+hermes skills list</code></pre></div>
+          <div class="terminal"><div class="terminal-head">Codex</div><pre><code>gh skill install mc-harness-bridge/mc-harness-bridge mc-harness-bridge@v0.1.0 --agent codex --scope user</code></pre></div>
+          <div class="links"><a href="https://github.com/mc-harness-bridge/agent-hooks">Hermes setup ↗</a><a href="https://github.com/mc-harness-bridge/mc-harness-bridge/tree/v0.1.0/skills/mc-harness-bridge">Skill source ↗</a></div>
+        </article>
+      </div>
+    </div>
+  </section>
+  <section class="wrap verification" id="verification">
+    <div><h2>Minecart ROM verification</h2><p>Hermes restored the snapshot, operated the note block, and replied to the same online player. The reply matched independent records for all five carts, including the empty cart and duplicate inventories.</p><a href="https://github.com/mc-harness-bridge/mc-harness-bridge/tree/main/evidence">View run evidence ↗</a></div>
+    <div><h3>Platform coverage</h3><p>Public installation and connection tested on Windows amd64 and WSL Linux amd64. Windows arm64, Linux arm64 and both macOS architectures have cross-compiled builds.</p><a href="https://github.com/mc-harness-bridge/design/blob/main/status-2026-12-07.md">Read restore coverage and limits ↗</a></div>
+  </section>
+</main>
+<footer class="wrap"><span>MC Harness Bridge</span><a href="https://github.com/mc-harness-bridge/mc-harness-bridge/issues">GitHub issues ↗</a></footer>
+</body>
+</html>
