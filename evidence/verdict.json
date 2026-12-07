@@ -1,0 +1,44 @@
+{
+  "passed": true,
+  "minecraft": "26.2",
+  "fabricLoader": "0.19.5",
+  "fabricApi": "0.161.0+26.2",
+  "carpet": "26.2+v260616",
+  "java": 25,
+  "model": "deepseek-flash",
+  "deliveryId": "3c09ab9f-5786-459c-91d3-56329684e2a0",
+  "hermesSession": "20261207_142850_751b95a5",
+  "snapshot": {
+    "snapshotId": "60cd289a-9957-4da1-b62c-e3d790cc3634",
+    "size": 786443,
+    "sha256": "b53e27054309b0dc6f59318acbc04b500d83c47586b94c8defc861a7e6c473b1",
+    "tick": 636,
+    "createdAt": "2026-12-07T06:28:50.066507722Z",
+    "scope": "all-generated",
+    "warnings": []
+  },
+  "archiveVerified": true,
+  "auditSession": "s1796624941868",
+  "auditCounts": {
+    "session_start": 1,
+    "audit_ready": 1,
+    "cart_tracked": 5,
+    "phase": 2,
+    "input_attempt": 10,
+    "input_request": 5,
+    "input_processed": 5,
+    "cart_exit": 5,
+    "cart_remove": 5,
+    "audit_end": 1
+  },
+  "matchingExitAndRemovalInventories": 5,
+  "clientAgentMessages": [
+    "[Agent] ROM-ISSUE1-WIRE-CHECK",
+    "[Agent] \u5df2\u5728\u5206\u6790\u526f\u672c\uff08\u5feb\u7167 60cd289a-9957-4da1-b62c-e3d790cc3634\uff09\u4e0a\u5b9e\u9645\u64cd\u4f5c\u97f3\u7b26\u76d2 5 \u6b21\u3002\u6bcf\u6b21\uff1atp \u5230 11.5 -53 -24.5 \u9762\u5411\u673a\u5668 \u2192 use once \u2192 tick sprint 24 \u2192 \u786e\u8ba4 11 -51 -22 \u5df2\u6062\u590d\u4e3a minecraft:sand \u2192 \u8bfb\u5168\u90e8 chest_minecart \u7684 NBT\u3002\n\u5224\u5b9a\u5f39\u51fa\u987a\u5e8f\u7684\u4f9d\u636e\uff1a\u6bcf\u6b21\u6309\u4e0b\u540e\uff0c\u88ab\u5f39\u51fa\u7684\u90a3\u8f86\u8f66\u6b63\u597d\u79bb\u5f00 x=14.5 \u7684\u8f66\u5806\u5e76\u51fa\u73b0\u5728 x\u224820.48\uff0c\u800c\u672c\u5806\u5269\u4f59\u8f66\u6570\u4f9d\u6b21\u4e3a 4/3/2/1/0\uff1b\u5148\u524d\u5f39\u51fa\u7684\u8f66\u7ee7\u7eed\u4e1c\u79fb\u4e0b\u843d\uff0822.66\u219223.27\u219223.43\u219223.48\uff09\uff0c\u56e0\u6b64\u6bcf\u6309\u4e00\u6b21\u7684\u8f66\u8f86\u5f52\u5c5e\u552f\u4e00\uff0c\u6309 UUID+Pos \u5bf9\u9f50\u30025 \u8f86\u8f66\u5728\u5feb\u7167\u91cc\u672c\u5c31\u5b58\u5728\uff0cUUID \u4e0d\u53d8\uff0c\u6545\u7528\u201c\u672c\u6b21\u65b0\u79bb\u5f00\u5806\u53e0\u3001\u4f4d\u7f6e x\u224820.48\u201d\u6765\u754c\u5b9a\u8be5\u6b21\u5f39\u51fa\u7684\u8f66\u4e0e\u5b83\u7684 Items\u3002\n\u6309\u5f39\u51fa\u987a\u5e8f\uff08slot \u5373 NBT \u7684 Slot\uff09\uff1a\n[[{\"slot\":7,\"id\":\"minecraft:sand\",\"count\":2}],[{\"slot\":25,\"id\":\"minecraft:redstone\",\"count\":4}],[{\"slot\":10,\"id\":\"minecraft:copper_ingot\",\"count\":2},{\"slot\":11,\"id\":\"minecraft:sand\",\"count\":4}],[],[{\"slot\":25,\"id\":\"minecraft:redstone\",\"count\":4}]]\n\u5373\uff1a1) \u6c99\u5b50x2\uff1b2) \u7ea2\u77f3x4\uff1b3) \u94dc\u952dx2+\u6c99\u5b50x4\uff1b4) \u7a7a\u8f66\uff1b5) \u7ea2\u77f3x4\u3002\u5e93\u5b58\u53d6\u81ea\u5f39\u51fa\u77ac\u95f4\u7684 Items \u8bfb\u6570\uff08\u524d\u4e00\u8f66\u7684\u540e\u7eed\u8bfb\u6570\u662f\u540c\u4e00\u5b9e\u4f53\u5728\u4e0b\u843d\uff0c\u7269\u54c1\u672a\u53d8\uff09\u3002\u6700\u540e tick sprint 200 \u540e execute if entity @e[type=minecraft:chest_minecart] \u6d4b\u8bd5\u5931\u8d25\uff0c\u573a\u4e0a\u5df2\u65e0\u7bb1\u5b50\u77ff\u8f66\u3002",
+    "[Agent] ROM-ISSUE1-END"
+  ],
+  "finalReplyReceived": true,
+  "hermesTurnEnd": null,
+  "hermesApiCallsObserved": 27,
+  "testProcessesStopped": true
+}

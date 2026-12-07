@@ -1,0 +1,577 @@
+{
+  "carts": [
+    [
+      {
+        "slot": 7,
+        "item": "minecraft:sand",
+        "count": 2
+      }
+    ],
+    [
+      {
+        "slot": 25,
+        "item": "minecraft:redstone",
+        "count": 4
+      }
+    ],
+    [
+      {
+        "slot": 10,
+        "item": "minecraft:copper_ingot",
+        "count": 2
+      },
+      {
+        "slot": 11,
+        "item": "minecraft:sand",
+        "count": 4
+      }
+    ],
+    [],
+    [
+      {
+        "slot": 25,
+        "item": "minecraft:redstone",
+        "count": 4
+      }
+    ]
+  ],
+  "exits": [
+    {
+      "type": "cart_exit",
+      "uuid": "147a1283-8555-44d4-93eb-c31c89bbe2aa",
+      "cartType": "minecraft:chest_minecart",
+      "epoch": 1,
+      "pos": {
+        "x": 15.0,
+        "y": -48.87,
+        "z": -21.5
+      },
+      "motion": {
+        "x": 1.0,
+        "y": 0.749,
+        "z": 0.0
+      },
+      "level": "minecraft:overworld",
+      "via": "output_region",
+      "stackRegion": "stack",
+      "outputRegion": "output",
+      "inventory": [
+        {
+          "slot": 7,
+          "item": "minecraft:sand",
+          "count": 2
+        }
+      ],
+      "inventoryDigest": "00d741ac4c5f8d1d",
+      "seq": 1138,
+      "tick": 226,
+      "wall": 1796624952985,
+      "run": "rom-issue1",
+      "inst": "restored",
+      "session": "s1796624941868",
+      "phase": "experiment"
+    },
+    {
+      "type": "cart_exit",
+      "uuid": "9d7a7df2-836a-4257-863d-00cf28b19e98",
+      "cartType": "minecraft:chest_minecart",
+      "epoch": 1,
+      "pos": {
+        "x": 15.0,
+        "y": -48.87,
+        "z": -21.5
+      },
+      "motion": {
+        "x": 1.0,
+        "y": 0.749,
+        "z": 0.0
+      },
+      "level": "minecraft:overworld",
+      "via": "output_region",
+      "stackRegion": "stack",
+      "outputRegion": "output",
+      "inventory": [
+        {
+          "slot": 25,
+          "item": "minecraft:redstone",
+          "count": 4
+        }
+      ],
+      "inventoryDigest": "73c2f70f785dd6fa",
+      "seq": 2009,
+      "tick": 399,
+      "wall": 1796624960469,
+      "run": "rom-issue1",
+      "inst": "restored",
+      "session": "s1796624941868",
+      "phase": "experiment"
+    },
+    {
+      "type": "cart_exit",
+      "uuid": "ba1f90b3-4d9a-419d-8524-f857eb199fca",
+      "cartType": "minecraft:chest_minecart",
+      "epoch": 1,
+      "pos": {
+        "x": 15.0,
+        "y": -48.87,
+        "z": -21.5
+      },
+      "motion": {
+        "x": 1.0,
+        "y": 0.749,
+        "z": 0.0
+      },
+      "level": "minecraft:overworld",
+      "via": "output_region",
+      "stackRegion": "stack",
+      "outputRegion": "output",
+      "inventory": [
+        {
+          "slot": 10,
+          "item": "minecraft:copper_ingot",
+          "count": 2
+        },
+        {
+          "slot": 11,
+          "item": "minecraft:sand",
+          "count": 4
+        }
+      ],
+      "inventoryDigest": "14ea3dc6b2c0a6d1",
+      "seq": 2785,
+      "tick": 553,
+      "wall": 1796624966989,
+      "run": "rom-issue1",
+      "inst": "restored",
+      "session": "s1796624941868",
+      "phase": "experiment"
+    },
+    {
+      "type": "cart_exit",
+      "uuid": "daf17bcd-8b66-4e69-b25b-8cea1b19146d",
+      "cartType": "minecraft:chest_minecart",
+      "epoch": 1,
+      "pos": {
+        "x": 15.0,
+        "y": -48.87,
+        "z": -21.5
+      },
+      "motion": {
+        "x": 1.0,
+        "y": 0.749,
+        "z": 0.0
+      },
+      "level": "minecraft:overworld",
+      "via": "output_region",
+      "stackRegion": "stack",
+      "outputRegion": "output",
+      "inventory": [],
+      "inventoryDigest": "4f53cda18c2baa0c",
+      "seq": 3401,
+      "tick": 675,
+      "wall": 1796624971908,
+      "run": "rom-issue1",
+      "inst": "restored",
+      "session": "s1796624941868",
+      "phase": "experiment"
+    },
+    {
+      "type": "cart_exit",
+      "uuid": "0b8ef950-0511-48be-a8b4-f50f3edb3b6b",
+      "cartType": "minecraft:chest_minecart",
+      "epoch": 1,
+      "pos": {
+        "x": 15.0,
+        "y": -48.87,
+        "z": -21.5
+      },
+      "motion": {
+        "x": 1.0,
+        "y": 0.749,
+        "z": 0.0
+      },
+      "level": "minecraft:overworld",
+      "via": "output_region",
+      "stackRegion": "stack",
+      "outputRegion": "output",
+      "inventory": [
+        {
+          "slot": 25,
+          "item": "minecraft:redstone",
+          "count": 4
+        }
+      ],
+      "inventoryDigest": "73c2f70f785dd6fa",
+      "seq": 4017,
+      "tick": 797,
+      "wall": 1796624976826,
+      "run": "rom-issue1",
+      "inst": "restored",
+      "session": "s1796624941868",
+      "phase": "experiment"
+    }
+  ],
+  "inputs": [
+    {
+      "type": "input_processed",
+      "pos": {
+        "x": 11.0,
+        "y": -54.0,
+        "z": -23.0
+      },
+      "block": "minecraft:note_block",
+      "region": "note-block",
+      "targetInput": true,
+      "eventId": 0,
+      "eventParam": 0,
+      "played": true,
+      "path": "playNote",
+      "note": 21,
+      "instrument": "HARP",
+      "requestSeq": 1115,
+      "requestTrigger": "player",
+      "attemptSeq": 1116,
+      "operator": {
+        "uuid": "b30a7a91-4174-336c-b8e7-bf54b673f927",
+        "name": "rom_operator"
+      },
+      "agentOp": true,
+      "orderingEvidence": true,
+      "seq": 1117,
+      "tick": 222,
+      "wall": 1796624952929,
+      "run": "rom-issue1",
+      "inst": "restored",
+      "session": "s1796624941868",
+      "phase": "experiment"
+    },
+    {
+      "type": "input_processed",
+      "pos": {
+        "x": 11.0,
+        "y": -54.0,
+        "z": -23.0
+      },
+      "block": "minecraft:note_block",
+      "region": "note-block",
+      "targetInput": true,
+      "eventId": 0,
+      "eventParam": 0,
+      "played": true,
+      "path": "playNote",
+      "note": 22,
+      "instrument": "HARP",
+      "requestSeq": 1985,
+      "requestTrigger": "player",
+      "attemptSeq": 1986,
+      "operator": {
+        "uuid": "b30a7a91-4174-336c-b8e7-bf54b673f927",
+        "name": "rom_operator"
+      },
+      "agentOp": true,
+      "orderingEvidence": true,
+      "seq": 1987,
+      "tick": 395,
+      "wall": 1796624960415,
+      "run": "rom-issue1",
+      "inst": "restored",
+      "session": "s1796624941868",
+      "phase": "experiment"
+    },
+    {
+      "type": "input_processed",
+      "pos": {
+        "x": 11.0,
+        "y": -54.0,
+        "z": -23.0
+      },
+      "block": "minecraft:note_block",
+      "region": "note-block",
+      "targetInput": true,
+      "eventId": 0,
+      "eventParam": 0,
+      "played": true,
+      "path": "playNote",
+      "note": 23,
+      "instrument": "HARP",
+      "requestSeq": 2760,
+      "requestTrigger": "player",
+      "attemptSeq": 2761,
+      "operator": {
+        "uuid": "b30a7a91-4174-336c-b8e7-bf54b673f927",
+        "name": "rom_operator"
+      },
+      "agentOp": true,
+      "orderingEvidence": true,
+      "seq": 2762,
+      "tick": 549,
+      "wall": 1796624966936,
+      "run": "rom-issue1",
+      "inst": "restored",
+      "session": "s1796624941868",
+      "phase": "experiment"
+    },
+    {
+      "type": "input_processed",
+      "pos": {
+        "x": 11.0,
+        "y": -54.0,
+        "z": -23.0
+      },
+      "block": "minecraft:note_block",
+      "region": "note-block",
+      "targetInput": true,
+      "eventId": 0,
+      "eventParam": 0,
+      "played": true,
+      "path": "playNote",
+      "note": 24,
+      "instrument": "HARP",
+      "requestSeq": 3375,
+      "requestTrigger": "player",
+      "attemptSeq": 3376,
+      "operator": {
+        "uuid": "b30a7a91-4174-336c-b8e7-bf54b673f927",
+        "name": "rom_operator"
+      },
+      "agentOp": true,
+      "orderingEvidence": true,
+      "seq": 3377,
+      "tick": 671,
+      "wall": 1796624971856,
+      "run": "rom-issue1",
+      "inst": "restored",
+      "session": "s1796624941868",
+      "phase": "experiment"
+    },
+    {
+      "type": "input_processed",
+      "pos": {
+        "x": 11.0,
+        "y": -54.0,
+        "z": -23.0
+      },
+      "block": "minecraft:note_block",
+      "region": "note-block",
+      "targetInput": true,
+      "eventId": 0,
+      "eventParam": 0,
+      "played": true,
+      "path": "playNote",
+      "note": 0,
+      "instrument": "HARP",
+      "requestSeq": 3990,
+      "requestTrigger": "player",
+      "attemptSeq": 3991,
+      "operator": {
+        "uuid": "b30a7a91-4174-336c-b8e7-bf54b673f927",
+        "name": "rom_operator"
+      },
+      "agentOp": true,
+      "orderingEvidence": true,
+      "seq": 3992,
+      "tick": 793,
+      "wall": 1796624976772,
+      "run": "rom-issue1",
+      "inst": "restored",
+      "session": "s1796624941868",
+      "phase": "experiment"
+    }
+  ],
+  "removals": {
+    "147a1283-8555-44d4-93eb-c31c89bbe2aa": {
+      "type": "cart_remove",
+      "uuid": "147a1283-8555-44d4-93eb-c31c89bbe2aa",
+      "cartType": "minecraft:chest_minecart",
+      "epoch": 1,
+      "reason": "DISCARDED",
+      "shouldDestroy": true,
+      "shouldSave": false,
+      "pos": {
+        "x": 23.493,
+        "y": -128.317,
+        "z": -21.5
+      },
+      "motion": {
+        "x": 0.0,
+        "y": -0.759,
+        "z": 0.0
+      },
+      "level": "minecraft:overworld",
+      "exited": true,
+      "exitVia": "output_region",
+      "inventory": [
+        {
+          "slot": 7,
+          "item": "minecraft:sand",
+          "count": 2
+        }
+      ],
+      "inventoryDigest": "00d741ac4c5f8d1d",
+      "capturedPath": "minecart_container_remove_before_drop",
+      "permanent": true,
+      "seq": 4684,
+      "tick": 931,
+      "wall": 1796624981697,
+      "run": "rom-issue1",
+      "inst": "restored",
+      "session": "s1796624941868",
+      "phase": "experiment"
+    },
+    "9d7a7df2-836a-4257-863d-00cf28b19e98": {
+      "type": "cart_remove",
+      "uuid": "9d7a7df2-836a-4257-863d-00cf28b19e98",
+      "cartType": "minecraft:chest_minecart",
+      "epoch": 1,
+      "reason": "DISCARDED",
+      "shouldDestroy": true,
+      "shouldSave": false,
+      "pos": {
+        "x": 23.493,
+        "y": -128.317,
+        "z": -21.5
+      },
+      "motion": {
+        "x": 0.0,
+        "y": -0.759,
+        "z": 0.0
+      },
+      "level": "minecraft:overworld",
+      "exited": true,
+      "exitVia": "output_region",
+      "inventory": [
+        {
+          "slot": 25,
+          "item": "minecraft:redstone",
+          "count": 4
+        }
+      ],
+      "inventoryDigest": "73c2f70f785dd6fa",
+      "capturedPath": "minecart_container_remove_before_drop",
+      "permanent": true,
+      "seq": 4785,
+      "tick": 956,
+      "wall": 1796624981714,
+      "run": "rom-issue1",
+      "inst": "restored",
+      "session": "s1796624941868",
+      "phase": "experiment"
+    },
+    "ba1f90b3-4d9a-419d-8524-f857eb199fca": {
+      "type": "cart_remove",
+      "uuid": "ba1f90b3-4d9a-419d-8524-f857eb199fca",
+      "cartType": "minecraft:chest_minecart",
+      "epoch": 1,
+      "reason": "DISCARDED",
+      "shouldDestroy": true,
+      "shouldSave": false,
+      "pos": {
+        "x": 23.493,
+        "y": -128.317,
+        "z": -21.5
+      },
+      "motion": {
+        "x": 0.0,
+        "y": -0.759,
+        "z": 0.0
+      },
+      "level": "minecraft:overworld",
+      "exited": true,
+      "exitVia": "output_region",
+      "inventory": [
+        {
+          "slot": 10,
+          "item": "minecraft:copper_ingot",
+          "count": 2
+        },
+        {
+          "slot": 11,
+          "item": "minecraft:sand",
+          "count": 4
+        }
+      ],
+      "inventoryDigest": "14ea3dc6b2c0a6d1",
+      "capturedPath": "minecart_container_remove_before_drop",
+      "permanent": true,
+      "seq": 4861,
+      "tick": 981,
+      "wall": 1796624981725,
+      "run": "rom-issue1",
+      "inst": "restored",
+      "session": "s1796624941868",
+      "phase": "experiment"
+    },
+    "daf17bcd-8b66-4e69-b25b-8cea1b19146d": {
+      "type": "cart_remove",
+      "uuid": "daf17bcd-8b66-4e69-b25b-8cea1b19146d",
+      "cartType": "minecraft:chest_minecart",
+      "epoch": 1,
+      "reason": "DISCARDED",
+      "shouldDestroy": true,
+      "shouldSave": false,
+      "pos": {
+        "x": 23.493,
+        "y": -128.317,
+        "z": -21.5
+      },
+      "motion": {
+        "x": 0.0,
+        "y": -0.759,
+        "z": 0.0
+      },
+      "level": "minecraft:overworld",
+      "exited": true,
+      "exitVia": "output_region",
+      "inventory": [],
+      "inventoryDigest": "4f53cda18c2baa0c",
+      "capturedPath": "minecart_container_remove_before_drop",
+      "permanent": true,
+      "seq": 4912,
+      "tick": 1006,
+      "wall": 1796624981770,
+      "run": "rom-issue1",
+      "inst": "restored",
+      "session": "s1796624941868",
+      "phase": "experiment"
+    },
+    "0b8ef950-0511-48be-a8b4-f50f3edb3b6b": {
+      "type": "cart_remove",
+      "uuid": "0b8ef950-0511-48be-a8b4-f50f3edb3b6b",
+      "cartType": "minecraft:chest_minecart",
+      "epoch": 1,
+      "reason": "DISCARDED",
+      "shouldDestroy": true,
+      "shouldSave": false,
+      "pos": {
+        "x": 23.493,
+        "y": -128.317,
+        "z": -21.5
+      },
+      "motion": {
+        "x": 0.0,
+        "y": -0.759,
+        "z": 0.0
+      },
+      "level": "minecraft:overworld",
+      "exited": true,
+      "exitVia": "output_region",
+      "inventory": [
+        {
+          "slot": 25,
+          "item": "minecraft:redstone",
+          "count": 4
+        }
+      ],
+      "inventoryDigest": "73c2f70f785dd6fa",
+      "capturedPath": "minecart_container_remove_before_drop",
+      "permanent": true,
+      "seq": 4938,
+      "tick": 1031,
+      "wall": 1796624981772,
+      "run": "rom-issue1",
+      "inst": "restored",
+      "session": "s1796624941868",
+      "phase": "experiment"
+    }
+  }
+}
